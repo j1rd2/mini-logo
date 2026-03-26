@@ -1,6 +1,10 @@
 #pragma once
+#include <string>
+class App 
+{
+    private:
+        std::string currentText;
 
-class App {
-public:
-    void run();
+    public:
+        void run();
 };

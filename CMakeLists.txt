@@ -16,6 +16,7 @@ add_executable(TurtleInterpreter
     src/Parser.cpp
     src/Renderer.cpp
     src/Turtle.cpp
+    utils/TextUtils.cpp
 )
 
 target_include_directories(TurtleInterpreter PRIVATE include)
